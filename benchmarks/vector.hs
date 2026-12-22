@@ -59,10 +59,10 @@ makeItems n = U.generate n $ \i ->
 data Box a = Box a
   deriving Functor
 instance Applicative Box where
-  pure = return
+  pure = Box
   (<*>) = ap
 instance Monad Box where
-  return = Box
+  return = pure
   Box a >>= f = f a
 
 my_foldr :: (U.Unbox a) => (a -> r -> r) -> r -> U.Vector a -> r
