@@ -79,10 +79,9 @@ import Foreign.Ptr
 import qualified System.IO as IO
 import System.IO.Unsafe
 
-import GHC.Exts (Addr#, State#, RealWorld, Ptr(..), Int(..), Int#)
-import GHC.Magic (oneShot)
+import GHC.Exts (Addr#, State#, RealWorld, Ptr(..), Int(..), Int#, oneShot,
+  unpackCString#)
 import GHC.IO (IO(..), unIO)
-import GHC.CString (unpackCString#)
 
 import qualified Data.ByteString.Builder.Prim as P
 import qualified Data.ByteString.Builder.Prim.Internal as PI
